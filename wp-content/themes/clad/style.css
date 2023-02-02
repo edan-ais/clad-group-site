@@ -894,6 +894,10 @@ body.home  {
     z-index: 5;
 }
 
+.team-slider {
+    margin: 0 !important;
+}
+
 .team-columns {
     display: flex;
     justify-content: space-between;
@@ -902,7 +906,7 @@ body.home  {
 
 .team-photo {
     width: 55%;
-    height: calc(100vh - 300px);
+    height: calc(100vh - 270px);
     position: relative;
 }
 
@@ -931,7 +935,7 @@ body.home  {
     border-top: var(--color-brightblue) 2px solid;
     padding-top: 50px;
     color: #fff;
-    height: calc(100vh - 352px);
+    height: calc(100vh - 422px);
     overflow-y: scroll;
 }
 
