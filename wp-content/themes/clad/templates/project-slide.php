@@ -1,0 +1,25 @@
+<?php 
+
+global $post;
+
+$location = get_field('location');
+$description = get_field('short_description');
+$feat_image_url = wp_get_attachment_url( get_post_thumbnail_id() );
+
+$i = $args['index'];
+$total = $args['total_count'];
+
+?>
+
+<div class="project-slide slide" style="background-image: url(<?php echo $feat_image_url; ?>);" data-anchor="<?php echo $post->post_name; ?>">
+    <div class="project-details">
+        <?php if($i && $total) { 
+            echo get_number_pagination($i, $total);
+        } ?>
+        <div class="project-content">
+            <h3 class="h4"><?php the_title(); ?></h3>
+            <?php if($location) { ?><h4 class="h6 project-location"><?php echo $location; ?></h4><?php } ?>
+            <?php if($description) { echo '<p>' . $description . '</p>'; } ?>
+        </div>
+    </div>
+</div>

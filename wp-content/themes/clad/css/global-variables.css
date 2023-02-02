@@ -1,0 +1,63 @@
+:root {
+    --color-darkblue: #101721;
+    --color-medblue: #254559;
+    --color-brightblue: #24668E;
+    --color-lightblue: #A3D5D3;
+    --color-red: #de4047;
+    --color-lightgrey: #c1bfbf;
+    --color-mediumgrey: #5d5958;
+
+    --fontsize-xxl: 180px;
+    --fontsize-xl: 80px;
+    --fontsize-lg: 40px;
+    --fontsize-md: 32px;
+    --fontsize-sm: 18px;
+    --fontsize-xs: 15px;
+    --fontsize-xxs: 14px;
+
+    --lineheight-xl: 1.5;
+    --lineheight-lg: 1.4;
+    --lineheight-md: 1.2;
+    --lineheight-sm: 1;
+
+    --letterspacing-lg: .05em;
+
+    --font-headline: factoria, serif;
+    --font-body: proxima-nova, sans-serif;
+}     
+
+@media all and (max-width: 1800px) {
+    :root {
+        --fontsize-xxl: 130px;
+    }  
+}
+
+@media all and (max-width: 1200px) {
+    :root {
+        --fontsize-xxl: 100px;
+        --fontsize-xl: 60px;
+    }  
+}
+
+@media all and (max-width: 980px) {
+    :root {
+        --fontsize-xxl: 70px;
+        --fontsize-xl: 46px;
+        --fontsize-lg: 28px;
+        --fontsize-md: 21px;
+    }  
+}
+
+@media all and (max-width: 767px) {
+    :root {
+        --fontsize-xxl: 50px;
+        --fontsize-xl: 32px;
+        --fontsize-lg: 24px;
+    }  
+}
+
+@media all and (max-width: 500px) {
+    :root {
+        --fontsize-xxl: 40px;
+    }  
+}
