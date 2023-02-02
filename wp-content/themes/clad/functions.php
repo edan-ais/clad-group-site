@@ -49,7 +49,7 @@ function get_SH_activation_key() {
 
     if (isset($_ENV['PANTHEON_ENVIRONMENT'])) {
         if (in_array($_ENV['PANTHEON_ENVIRONMENT'], array( 'live' ))) {
-            $SH_activation_key = 'MEVkMjl5YTNkcGRHaGpiR0ZrTG1OdmJRPT05al9mS25jMk55YjJ4c1NHOXlhWHB2Ym5SaGJHeDVBTzA=';
+            $SH_activation_key = 'cGpZMnhoWkdkeWIzVndMblZ6S2pfM2JqYzJOeWIyeHNTRzl5YVhwdmJuUmhiR3g1TWRH';
         }
     }
 
