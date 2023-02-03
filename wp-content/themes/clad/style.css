@@ -59,10 +59,6 @@ body, html {
     scrollbar-width: none;  /* Firefox */
 }
 
-#home-page-slider .et_pb_row {
-    overflow-x: clip;
-}
-
 /* ------------------ FOOTER ------------------ */
 
 .dots {
