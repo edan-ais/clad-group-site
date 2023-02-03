@@ -17,6 +17,7 @@
 			continuousVertical: false,
 			sectionSelector: '.home-section',
 			scrollOverflow: true,
+			credits: false,
 			navigation: true, 
 			beforeLeave: function(origin, destination, direction, trigger){
 				const menuIsOpen = $('.header-menu').hasClass('open-menu');
