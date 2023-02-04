@@ -86,6 +86,14 @@ footer .et_builder_inner_content {
 
 /* ------------------ LISTS ------------------ */
 
+.et_pb_text_inner ul {
+    padding-left: 20px;
+}
+
+.et_pb_text_inner ul li {
+    list-style-type: disc;
+}
+
 .line-list ul {
     border-bottom: 2px solid var(--color-brightblue);
     padding: 0 !important;
@@ -95,28 +103,17 @@ footer .et_builder_inner_content {
     padding: 10px 0;
     text-transform: uppercase;
     border-top: 2px solid var(--color-brightblue);
+    list-style-type: none !important;
 }
 
-.column-list {
+.column-list ul {
     display: flex;
-    column-gap: 2%;
+    column-gap: 4%;
     flex-wrap: wrap;
 }
 
 .column-list li {
-    width: 32%;
-}
-
-@media all and (max-width: 980px) {
-    .column-list {
-        display: flex;
-        column-gap: 4%;
-        flex-wrap: wrap;
-    }
-    
-    .column-list li {
-        width: 48%;
-    }
+    width: 48%;
 }
 
 @media all and (max-width: 767px) {
