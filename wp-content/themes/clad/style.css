@@ -84,6 +84,10 @@ footer .et_builder_inner_content {
     position: unset !important;
 }
 
+footer.home-section {
+    justify-content: flex-end !important;
+}
+
 /* ------------------ LISTS ------------------ */
 
 .et_pb_text_inner ul {
@@ -813,7 +817,7 @@ body.home  {
     width: 100%;
     bottom: 0;
     left: 0;
-    padding: 50px 5% 130px;
+    padding: 50px 5% 100px;
     z-index: 9;
 }
 
@@ -877,8 +881,7 @@ body.home  {
 }
 
 .projects-pagination-container {
-    padding: 20px 0 30px;
-    border-top: 1px solid var(--color-lightgrey);    
+    padding: 0 0 30px;
     width: 90%;
     margin: 0 auto;
     display: flex;
