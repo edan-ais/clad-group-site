@@ -423,7 +423,7 @@ p:empty {
     transition: transform 500ms cubic-bezier(0.63, 0.64, 0.3, 1) 0s;
 }
 
-[class*="fp-viewing-our-work-"] .fp-header,
+/* [class*="fp-viewing-our-work-"] .fp-header, */
 .fp-viewing-services .fp-header {
     transform: translateY(-100%);
 }
@@ -756,6 +756,10 @@ body.home  {
     padding-bottom: 0 !important;
 }
 
+.home h1 {
+	padding-bottom: 0 !important;
+}
+
 #fp-nav ul li a span, .fp-slidesNav ul li a span {
     width: 5px;
     height: 5px;
@@ -782,7 +786,7 @@ body.home  {
     transform: translate(50%, -50%);
 }
 
-[class*="fp-viewing-our-work-"] #fp-nav.fp-right,
+/* [class*="fp-viewing-our-work-"] #fp-nav.fp-right, */
 .fp-viewing-services #fp-nav.fp-right {    
     right: -50px !important;
 }
@@ -852,6 +856,7 @@ body.home  {
     width: 80px;
     height: 80px;
     transform: translateY(-50%);
+    display: none;
 }
 
 .fp-next {
