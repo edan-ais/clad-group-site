@@ -4,6 +4,7 @@
 	$(document).ready(function(){
 		reconstructFooter();
 		initializeFullPage();
+		setUpSlidesPagination();
 	}); 
 
 	function initializeFullPage() {
@@ -27,6 +28,11 @@
 				$('#home-page-slider').fadeTo(500, 1);
 			}
 		});
+	}
+
+	function setUpSlidesPagination() {
+		$('.projects-prev').on('click', function(){ fullpage_api.moveSlideLeft(); });
+		$('.projects-next').on('click', function(){ fullpage_api.moveSlideRight(); });
 	}
 
 	function reconstructFooter() {

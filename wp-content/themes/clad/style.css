@@ -813,11 +813,16 @@ body.home  {
     width: 100%;
     bottom: 0;
     left: 0;
-    padding: 50px 5%;
+    padding: 50px 5% 130px;
     z-index: 9;
 }
 
-.project-slide .project-details .project-content {
+.project-slide .project-details .project-columns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.project-slide .project-details .project-columns > div {
     width: 47.5%;
 }
 
@@ -840,6 +845,15 @@ body.home  {
     .project-slide .project-details .project-content {
         width: 100%;
     }
+
+    .project-slide .project-details .project-columns {
+        display: block;
+    }
+    
+    .project-slide .project-details .project-columns > div {
+        width: 100%;
+    }
+
     .project-slide .project-details .number-pagination {
         font-size: 40px;
     }
@@ -851,40 +865,65 @@ body.home  {
 }
 
 .fp-arrow {
-    border: none !important;
-    background: rgba(255,255,255,.5);
-    width: 80px;
-    height: 80px;
-    transform: translateY(-50%);
     display: none;
 }
 
-.fp-next {
-    right: 0;
+.projects-pagination {
+    position: absolute;
+    z-index: 9999;
+    width: 100%;
+    background: #fff;
+    bottom: 0;
 }
 
-.fp-prev {
-    left: 0;
+.projects-pagination-container {
+    padding: 20px 0 30px;
+    border-top: 1px solid var(--color-lightgrey);    
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
 }
 
-.fp-next:after {
+.projects-next,
+.projects-prev {
+    cursor: pointer;
+    color: var(--color-red);
+    font-size: var(--fontsize-xs);
+    text-transform: uppercase;
+    font-weight: 700;
+    background: none;
+    border: none;
+    line-height: 1;
+    position: relative;
+    top: -3px;
+    padding: 0;
+}
+
+.projects-prev {
+    transform: translateX(-6px);
+}
+
+.projects-next {
+    transform: translateX(6px);
+}
+
+.projects-next:after,
+.projects-prev:before {
+    font-family: ETmodules;
+    font-size: 1.5em;
+    position: relative;
+    top: 4px;
+}
+
+.projects-next:after {
     content: '\35';
 }
 
-.fp-prev:after {
+.projects-prev:before {
     content: '\34';
 }
 
-.fp-next:after,
-.fp-prev:after {
-    font-family: ETmodules;
-    font-size: 60px;
-    color: #fff;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-}
 
 /* ------------------ TEAM SECTION ------------------ */
 

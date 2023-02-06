@@ -17,9 +17,15 @@ $total = $args['total_count'];
             echo get_number_pagination($i, $total);
         } ?>
         <div class="project-content">
-            <h3 class="h4"><?php the_title(); ?></h3>
-            <?php if($location) { ?><h4 class="h6 project-location"><?php echo $location; ?></h4><?php } ?>
-            <?php if($description) { echo '<p>' . $description . '</p>'; } ?>
+            <div class="project-columns">
+                <div class="project-title">
+                    <h3 class="h4"><?php the_title(); ?></h3>
+                    <?php if($location) { ?><h4 class="h6 project-location"><?php echo $location; ?></h4><?php } ?>
+                </div>
+                <div class="project-desc">
+                    <?php if($description) { echo '<p>' . $description . '</p>'; } ?>
+                </div>
+            </div>
         </div>
     </div>
 </div>

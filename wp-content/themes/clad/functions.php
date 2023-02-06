@@ -179,6 +179,8 @@ function display_project_slides( $atts ) {
 
             $counter++;
         }
+
+        echo get_template_part('/templates/project', 'pagination');
     }
 
     wp_reset_postdata();
