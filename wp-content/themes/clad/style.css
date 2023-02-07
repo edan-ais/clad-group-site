@@ -88,6 +88,10 @@ footer.home-section {
     justify-content: flex-end !important;
 }
 
+footer a {
+    text-decoration: none !important;
+  }
+
 /* ------------------ LISTS ------------------ */
 
 .et_pb_text_inner ul {
@@ -1223,6 +1227,21 @@ body.home  {
     font-size: var(--fontsize-xs) !important;
 }
 
+#page-container .nf-form-content input[type=text],
+#page-container .nf-form-content input[type=email],
+#page-container .listcheckbox-wrap .nf-field-element label:after,
+#page-container .nf-form-content textarea{
+    background: #fff !important;
+    border-radius: 5px !important;
+}
+
+#page-container .nf-form-content .list-container ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 0;
+}
+
 #page-container .ninja-forms-field.et_pb_button {    
     font-size: var(--fontsize-xs) !important;
     background-color: var(--color-red) !important;
@@ -1233,6 +1252,7 @@ body.home  {
     border-style: solid !important;
     padding: 0.3em 1em!important;
     height: auto !important;
+    border-radius: 5px !important;
 }
 
 #page-container .ninja-forms-field.et_pb_button:hover {
