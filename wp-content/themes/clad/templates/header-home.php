@@ -2,7 +2,10 @@
     <div class="header-columns">
         <div class="header-logo">
             <a href="<?php echo get_bloginfo('url'); ?>">
-                <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/clad-logo.svg" alt="CLAD Consulting" />
+                <div class="logo-container">
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/clad-logo.svg" class="logo-default" alt="CLAD Consulting" />
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/images/logo-dark.svg" class="logo-dark" alt="CLAD Consulting" />
+                </div>
             </a>
         </div>
         <div class="header-menu">
