@@ -464,13 +464,13 @@ p:empty {
     opacity: 0;
 }
 
-.fp-viewing-contact .header-logo .logo-light,
-.fp-viewing-services .header-logo .logo-light {
+.fp-viewing-contact .fp-header:not(.open-menu) .header-logo .logo-light,
+.fp-viewing-services .fp-header:not(.open-menu) .header-logo .logo-light {
     opacity: 0;
 }
 
-.fp-viewing-contact .header-logo .logo-dark,
-.fp-viewing-services .header-logo .logo-dark {
+.fp-viewing-contact .fp-header:not(.open-menu) .header-logo .logo-dark,
+.fp-viewing-services .fp-header:not(.open-menu) .header-logo .logo-dark {
     opacity: 1;
 }
 
@@ -571,8 +571,8 @@ p:empty {
     animation-fill-mode: both;
 }
 
-.fp-viewing-contact .fp-header .hamburger-btn [class*="line-"],
-.fp-viewing-services .fp-header .hamburger-btn [class*="line-"] {
+.fp-viewing-contact .fp-header:not(.open-menu) .hamburger-btn [class*="line-"],
+.fp-viewing-services .fp-header:not(.open-menu) .hamburger-btn [class*="line-"] {
     background: var(--color-darkblue);
 }
 

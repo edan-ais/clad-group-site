@@ -9,8 +9,8 @@
         });
 
         $('.hamburger-btn').click(function() {
-            if(!$('.header-menu').hasClass('close-menu')) {
-                if($('.header-menu').hasClass('open-menu')) {
+            if(!$('.fp-header').hasClass('close-menu')) {
+                if($('.fp-header').hasClass('open-menu')) {
                     closeMenu();
                 } else {
                     openMenu();
@@ -19,26 +19,26 @@
         });
 
         $('.hamburger-btn').mouseenter(function() {
-            if($('.header-menu').hasClass('reset-menu')) {
-                $('.header-menu').removeClass('reset-menu');    
+            if($('.fp-header').hasClass('reset-menu')) {
+                $('.fp-header').removeClass('reset-menu');    
             }
         });
     }
 
     function closeMenu() {
-        $('.header-menu').addClass('close-menu');
-        $('.header-menu').removeClass('open-menu');
+        $('.fp-header').addClass('close-menu');
+        $('.fp-header').removeClass('open-menu');
         $('.main-menu').fadeOut(300);
 
         setTimeout(function(){
-            $('.header-menu').removeClass('close-menu');
-            $('.header-menu').addClass('reset-menu');     
+            $('.fp-header').removeClass('close-menu');
+            $('.fp-header').addClass('reset-menu');     
         }, 500);
     }
 
     function openMenu() {
-        $('.header-menu').removeClass('reset-menu');
-        $('.header-menu').addClass('open-menu');
+        $('.fp-header').removeClass('reset-menu');
+        $('.fp-header').addClass('open-menu');
         $('.main-menu').fadeIn(500);
     }
 })(jQuery);
