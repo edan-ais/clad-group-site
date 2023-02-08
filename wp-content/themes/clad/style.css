@@ -550,6 +550,15 @@ p:empty {
     color: var(--color-lightblue);
 }
 
+@media all and (max-height: 875px) {
+    .header-menu nav.main-menu ul {
+        bottom: 4vw;
+    }
+    .header-menu nav.main-menu ul li a {
+        font-size: 90px;
+    }
+}
+
 @media all and (max-width: 980px) {
     .header-menu nav.main-menu ul {
         bottom: 4vw;
@@ -566,6 +575,12 @@ p:empty {
 }
 
 @media all and (max-width: 550px) {
+    .header-menu nav.main-menu ul li a {
+        font-size: 50px;
+    }
+}
+
+@media all and (max-height: 630px) {
     .header-menu nav.main-menu ul li a {
         font-size: 50px;
     }
