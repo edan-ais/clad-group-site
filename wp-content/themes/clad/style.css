@@ -164,7 +164,7 @@ body h5, body h6 {
     color: var(--color-medblue);
 }
 
-body h1, .h1, .h1 *, .et-fb-root-ancestor h1, .et-fb-root-ancestor .h1, .et-fb-root-ancestor .h1 *, body.et-db #et-boc .et-l h1 {
+body h1, .h1, .h1 *, .et-fb-root-ancestor h1, .et-fb-root-ancestor .h1, .et-fb-root-ancestor .h1 *, body.et-db #et-boc .et-l h1, body.et-db #et-boc .et-l .h1 {
     font-size: var(--fontsize-xxl);
     font-weight: 700;
     line-height: var(--lineheight-sm);
@@ -173,7 +173,7 @@ body h1, .h1, .h1 *, .et-fb-root-ancestor h1, .et-fb-root-ancestor .h1, .et-fb-r
     font-family: var(--font-headline);
 }
 
-body h2, .h2, .h2 *, .et-fb-root-ancestor h2, .et-fb-root-ancestor .h2, .et-fb-root-ancestor .h2 *, body.et-db #et-boc .et-l h2  {
+body h2, .h2, .h2 *, .et-fb-root-ancestor h2, .et-fb-root-ancestor .h2, .et-fb-root-ancestor .h2 *, body.et-db #et-boc .et-l h2, body.et-db #et-boc .et-l .h2  {
     font-size: var(--fontsize-xl);
     font-weight: 500;
     line-height: var(--lineheight-sm);
@@ -183,7 +183,7 @@ body h2, .h2, .h2 *, .et-fb-root-ancestor h2, .et-fb-root-ancestor .h2, .et-fb-r
     font-family: var(--font-headline);
 }
 
-body h3, .h3, .h3 *, .et-fb-root-ancestor h3, .et-fb-root-ancestor .h3, .et-fb-root-ancestor .h3 *, body.et-db #et-boc .et-l h3  {
+body h3, .h3, .h3 *, .et-fb-root-ancestor h3, .et-fb-root-ancestor .h3, .et-fb-root-ancestor .h3 *, body.et-db #et-boc .et-l h3, body.et-db #et-boc .et-l .h3  {
     font-size: var(--fontsize-lg);
     font-weight: 400;
     text-transform: none;
@@ -192,7 +192,7 @@ body h3, .h3, .h3 *, .et-fb-root-ancestor h3, .et-fb-root-ancestor .h3, .et-fb-r
 }
 
 
-body h4, .h4, .h4 *, .et-fb-root-ancestor h4, .et-fb-root-ancestor .h4, .et-fb-root-ancestor .h4 *, body.et-db #et-boc .et-l h4  {
+body h4, .h4, .h4 *, .et-fb-root-ancestor h4, .et-fb-root-ancestor .h4, .et-fb-root-ancestor .h4 *, body.et-db #et-boc .et-l h4, body.et-db #et-boc .et-l .h4  {
     font-size: var(--fontsize-md);
     font-weight: 400;
     text-transform: none;
@@ -201,7 +201,7 @@ body h4, .h4, .h4 *, .et-fb-root-ancestor h4, .et-fb-root-ancestor .h4, .et-fb-r
 }
 
 
-body h5, .h5, .h5 *, .et-fb-root-ancestor h5, .et-fb-root-ancestor .h5, .et-fb-root-ancestor .h5 *, body.et-db #et-boc .et-l h5  {
+body h5, .h5, .h5 *, .et-fb-root-ancestor h5, .et-fb-root-ancestor .h5, .et-fb-root-ancestor .h5 *, body.et-db #et-boc .et-l h5, body.et-db #et-boc .et-l .h5  {
     font-size: var(--fontsize-sm);
     font-weight: 700;
     line-height: var(--lineheight-lg);
@@ -209,7 +209,7 @@ body h5, .h5, .h5 *, .et-fb-root-ancestor h5, .et-fb-root-ancestor .h5, .et-fb-r
     letter-spacing: var(--letterspacing-lg);
 }
 
-body h6, .h6, .h6 *, .et-fb-root-ancestor h6, .et-fb-root-ancestor .h6, .et-fb-root-ancestor .h6 *, body.et-db #et-boc .et-l h6  {
+body h6, .h6, .h6 *, .et-fb-root-ancestor h6, .et-fb-root-ancestor .h6, .et-fb-root-ancestor .h6 *, body.et-db #et-boc .et-l h6, body.et-db #et-boc .et-l .h6  {
     font-size: var(--fontsize-xs);
     font-weight: 700;
     line-height: var(--lineheight-lg);
@@ -998,8 +998,15 @@ body.home  {
 }
 
 .team-slide {
-
     border-top: var(--color-brightblue) 2px solid;
+}
+
+.et-fb-root-ancestor .team-slide {
+    display: none !important;
+}
+
+.et-fb-root-ancestor .team-slide:first-of-type {
+    display: block !important;
 }
 
 .team-columns {
@@ -1032,7 +1039,7 @@ body.home  {
     object-position: top center;
 }
 
-.slick-active .team-photo img {
+.slick-active .team-photo img, .et-fb-root-ancestor .team-photo img {
     opacity: 1;
 }
 
@@ -1044,14 +1051,14 @@ body.home  {
     overflow-y: scroll;
 }
 
-.person-name {
-    font-size: var(--fontsize-md);
-    color: #fff;
-    padding-bottom: 15px;
+.team-slider .team-slide .person-name {
+    font-size: var(--fontsize-md) !important;
+    color: #fff !important;
+    padding-bottom: 15px !important;
 }
 
-.person-title {
-    color: var(--color-lightblue);
+.team-slider .team-slide .person-title {
+    color: var(--color-lightblue) !important;
 }
 
 .team-pagination {
