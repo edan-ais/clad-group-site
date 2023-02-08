@@ -21,7 +21,6 @@ $photo_crop_position = get_field('photo_crop_position');
                 </div>
                 <button class="et_pb_button bio-toggle">Read Bio</button>
             </div>
-            <div class="team-dots"></div>
         </div>
     </div>
 </div>
