@@ -6,7 +6,7 @@
     });
 
     $(window).resize(function(){
-        fixHeightCarousel();
+        setHeight();
     });
 
     function toggleMenu() {
