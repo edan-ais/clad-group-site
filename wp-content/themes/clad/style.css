@@ -492,6 +492,16 @@ p:empty {
     opacity: 1;
 }
 
+@media all and (max-width: 980px) {
+    .fp-viewing-our-team .fp-header:not(.open-menu) .header-logo .logo-light {
+        opacity: 0;
+    }
+
+    .fp-viewing-our-team .fp-header:not(.open-menu) .header-logo .logo-dark {
+        opacity: 1;
+    }
+}
+
 /* ------------------ NAVIGATION ------------------ */
 
 .header-menu {
@@ -592,6 +602,12 @@ p:empty {
 .fp-viewing-contact .fp-header:not(.open-menu) .hamburger-btn [class*="line-"],
 .fp-viewing-services .fp-header:not(.open-menu) .hamburger-btn [class*="line-"] {
     background: var(--color-darkblue);
+}
+
+@media all and (max-width: 980px) {
+    .fp-viewing-our-team .fp-header:not(.open-menu) .hamburger-btn [class*="line-"] {
+        background: var(--color-darkblue);
+    }
 }
 
 .hamburger-btn .line-1 {
