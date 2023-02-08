@@ -13,7 +13,14 @@ $photo_crop_position = get_field('photo_crop_position');
         <div class="team-content">
             <h3 class="person-name"><?php the_title(); ?></h3>
             <h4 class="person-title h6"><?php echo $title; ?></h4>
-            <?php echo $bio; ?>
+            <div class="person-bio-container">
+                <div class="person-bio-wrap">
+                    <div class="person-bio">
+                        <?php echo $bio; ?> 
+                    </div>
+                </div>
+                <button class="et_pb_button bio-toggle">Read Bio</button>
+            </div>
             <div class="team-dots"></div>
         </div>
     </div>

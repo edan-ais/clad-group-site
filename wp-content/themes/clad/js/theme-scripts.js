@@ -1,6 +1,7 @@
 (function($) {
     $(document).ready(function() {
         toggleMenu();
+        toggleBio();
     });
 
     function toggleMenu() {
@@ -41,4 +42,25 @@
         $('.fp-header').addClass('open-menu');
         $('.main-menu').fadeIn(500);
     }
+
+    function toggleBio() {
+        $('.bio-toggle').click(function(e) {
+            e.preventDefault();
+
+            const bioContainer = $(this).closest('.person-bio-container');
+
+            if(bioContainer.hasClass('expanded')) {
+                $(this).text('Read Bio');
+                bioContainer.removeClass('expanded');
+                bioContainer.find('.person-bio-wrap').height(0);
+            } else {
+                const bioHeight = bioContainer.find('.person-bio').height();
+                
+                $(this).text('Hide Bio');
+                bioContainer.addClass('expanded');
+                bioContainer.find('.person-bio-wrap').height(bioHeight);
+            }
+        });
+    }
+
 })(jQuery);
