@@ -13,7 +13,6 @@
 			fixedElements: '.fp-header',
 			scrollHorizontally: true,
 			scrollHorizontallyKey: php_vars.fullpageScrollHorizontally_activationKey,
-			menu: '.fullpage-menu',
 			autoScrolling:true,
 			continuousVertical: false,
 			sectionSelector: '.home-section',
