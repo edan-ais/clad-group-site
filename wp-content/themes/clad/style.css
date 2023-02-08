@@ -1201,6 +1201,16 @@ body.home  {
     color: var(--color-lightblue);
 }
 
+@media all and (min-width: 981px) and (max-height: 950px){
+    .team-slider-section {
+        padding: 100px 0;
+    }
+    .team-section-title {
+        padding-bottom: 30px;
+    }
+    
+}
+    
 
 @media all and (max-width:980px) {
     .team-slider {
