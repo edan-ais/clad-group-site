@@ -2,6 +2,11 @@
     $(document).ready(function() {
         toggleMenu();
         toggleBio();
+        fixHeightCarousel();
+    });
+
+    $(window).resize(function(){
+        fixHeightCarousel();
     });
 
     function toggleMenu() {
@@ -63,4 +68,13 @@
         });
     }
 
+    function fixHeightCarousel() {
+        if($(window).width() <= 980) {
+            const height = $(window).height();
+    
+            $('.team-slide').each(function() {
+                $(this).height(height);
+            });
+        }
+    }
 })(jQuery);

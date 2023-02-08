@@ -514,7 +514,8 @@ p:empty {
     display: none;
     position: fixed;
     width: 100vw;
-    height: 100vh;
+    height: 100vh; /* Fallback for browsers that do not support Custom Properties */
+    height: calc(var(--vh, 1vh) * 100);
     top: 0;
     left: 0;
     z-index:998;
@@ -552,7 +553,7 @@ p:empty {
 
 @media all and (max-height: 875px) {
     .header-menu nav.main-menu ul {
-        bottom: 4vw;
+        bottom: 50px;
     }
     .header-menu nav.main-menu ul li a {
         font-size: 90px;
@@ -561,7 +562,7 @@ p:empty {
 
 @media all and (max-width: 980px) {
     .header-menu nav.main-menu ul {
-        bottom: 4vw;
+        bottom: 50px;
     }
     .header-menu nav.main-menu ul li a {
         font-size: 90px;
@@ -1244,8 +1245,10 @@ body.home  {
 
 
     .team-slide {
-        height: 100vh;
+        height: 100vh; /* Fallback for browsers that do not support Custom Properties */
+        height: calc(var(--vh, 1vh) * 100);
         position: relative;
+        border: none;
     }
 
     .team-photo {
