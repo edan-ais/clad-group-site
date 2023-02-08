@@ -1022,7 +1022,7 @@ body.home  {
 }
 
 .home-section-team .slick-list {
-    z-index: 5;
+    z-index: 3;
 }
 
 .team-slider {
@@ -1373,6 +1373,13 @@ body.home  {
     flex-wrap: wrap;
     column-gap: 20px;
     row-gap: 0;
+}
+
+@media all and (max-width: 767px) {
+    #page-container .nf-form-content .list-container ul {
+        display: block;
+    }
+    
 }
 
 #page-container .ninja-forms-field.et_pb_button {    
