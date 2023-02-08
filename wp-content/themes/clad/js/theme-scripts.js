@@ -2,7 +2,7 @@
     $(document).ready(function() {
         toggleMenu();
         toggleBio();
-        fixHeightCarousel();
+        setHeight();
     });
 
     $(window).resize(function(){
@@ -68,13 +68,15 @@
         });
     }
 
-    function fixHeightCarousel() {
-        if($(window).width() <= 980) {
-            const height = $(window).height();
+    function setHeight() {
+        let vh = window.innerHeight * 0.01;
+        document.documentElement.style.setProperty('--vh', `${vh}px`);
+        // if($(window).width() <= 980) {
+        //     const height = $(window).height();
     
-            $('.team-slide').each(function() {
-                $(this).height(height);
-            });
-        }
+        //     $('.team-slide').each(function() {
+        //         $(this).height(height);
+        //     });
+        // }
     }
 })(jQuery);

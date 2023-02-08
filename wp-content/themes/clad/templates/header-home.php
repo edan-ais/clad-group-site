@@ -14,9 +14,9 @@
                 <span class="line-2"></span>
                 <span class="line-3"></span>
             </button>
-        </div>
-    </div>
-</header>
             <nav class="main-menu">
                 <?php echo get_main_menu(); ?>
             </nav>
+        </div>
+    </div>
+</header>

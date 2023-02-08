@@ -510,18 +510,19 @@ p:empty {
     text-align: right;
 }
 
-nav.main-menu {
+.header-menu nav.main-menu {
     display: none;
     position: fixed;
     width: 100vw;
-    height: 100%;
+    height: 100vh; /* Fallback for browsers that do not support Custom Properties */
+    height: calc(var(--vh, 1vh) * 100);
     top: 0;
     left: 0;
     z-index:998;
     background: var(--color-darkblue);
 }
 
-nav.main-menu ul {
+.header-menu nav.main-menu ul {
     display: block;
     width: 90%;
     position: absolute;
@@ -529,11 +530,11 @@ nav.main-menu ul {
     left: 5%;
 }
 
-nav.main-menu ul li {
+.header-menu nav.main-menu ul li {
     font-size: 18px;
 }
 
-nav.main-menu ul li a {
+.header-menu nav.main-menu ul li a {
     color: white;
     font-weight: 700;
     display: block;
@@ -546,42 +547,42 @@ nav.main-menu ul li a {
     font-size: 120px;
 }
 
-nav.main-menu ul li a:hover {
+.header-menu nav.main-menu ul li a:hover {
     color: var(--color-lightblue);
 }
 
 @media all and (max-height: 875px) {
-    nav.main-menu ul {
+    .header-menu nav.main-menu ul {
         bottom: 50px;
     }
-    nav.main-menu ul li a {
+    .header-menu nav.main-menu ul li a {
         font-size: 90px;
     }
 }
 
 @media all and (max-width: 980px) {
-    nav.main-menu ul {
+    .header-menu nav.main-menu ul {
         bottom: 50px;
     }
-    nav.main-menu ul li a {
+    .header-menu nav.main-menu ul li a {
         font-size: 90px;
     }
 }
 
 @media all and (max-width: 767px) {
-    nav.main-menu ul li a {
+    .header-menu nav.main-menu ul li a {
         font-size: 65px;
     }
 }
 
 @media all and (max-width: 550px) {
-    nav.main-menu ul li a {
+    .header-menu nav.main-menu ul li a {
         font-size: 50px;
     }
 }
 
 @media all and (max-height: 630px) {
-    nav.main-menu ul li a {
+    .header-menu nav.main-menu ul li a {
         font-size: 50px;
     }
 }
