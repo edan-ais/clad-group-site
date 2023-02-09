@@ -4,10 +4,12 @@
         toggleBio();
         toggleDesc();
         setHeight();
+        adjustProjectImageHeight();
     });
 
     $(window).resize(function(){
         setHeight();
+        adjustProjectImageHeight();
     });
 
     function toggleMenu() {
@@ -93,5 +95,17 @@
     function setHeight() {
         let vh = window.innerHeight * 0.01;
         document.documentElement.style.setProperty('--vh', `${vh}px`);
+    }
+
+    function adjustProjectImageHeight() {
+        $('.project-slide').each(function() {
+            const slide = $(this);
+            const projectContentHeight = slide.find('.project-details').outerHeight();
+            const windowHeight = $(window).height();
+            const projectImageHeight = windowHeight - projectContentHeight;
+
+            slide.find('.project-photo').height(projectImageHeight);
+            
+        });
     }
 })(jQuery);

@@ -12,7 +12,8 @@ $total = $args['total_count'];
 
 ?>
 
-<div class="project-slide slide" style="background-image: url(<?php echo $feat_image_url; ?>);" data-anchor="<?php echo $post->post_name; ?>">
+<div class="project-slide slide" data-anchor="<?php echo $post->post_name; ?>">
+    <div class="project-photo" style="background-image: url(<?php echo $feat_image_url; ?>);"></div>
     <div class="project-details">
         <?php if($i && $total) { 
             echo get_number_pagination($i, $total);

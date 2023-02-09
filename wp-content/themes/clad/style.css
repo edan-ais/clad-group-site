@@ -914,6 +914,17 @@ body.home  {
     background-position: center center;
 }
 
+.project-slide .project-photo {
+    background-size: cover;
+    background-position: center center;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 8;
+}
+
 .project-slide .project-details {
     background: #fff;
     position: absolute;
