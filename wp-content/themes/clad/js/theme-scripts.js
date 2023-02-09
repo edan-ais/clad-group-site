@@ -2,6 +2,7 @@
     $(document).ready(function() {
         toggleMenu();
         toggleBio();
+        toggleDesc();
         setHeight();
     });
 
@@ -64,6 +65,27 @@
                 $(this).text('Hide Bio');
                 bioContainer.addClass('expanded');
                 bioContainer.find('.person-bio-wrap').height(bioHeight);
+            }
+        });
+    }
+
+
+    function toggleDesc() {
+        $('.desc-toggle').click(function(e) {
+            e.preventDefault();
+
+            const descContainer = $(this).closest('.project-desc-container');
+
+            if(descContainer.hasClass('expanded')) {
+                $(this).text('Read Summary');
+                descContainer.removeClass('expanded');
+                descContainer.find('.project-desc-wrap').height(0);
+            } else {
+                const descHeight = descContainer.find('.project-desc').height();
+                
+                $(this).text('Hide Summary');
+                descContainer.addClass('expanded');
+                descContainer.find('.project-desc-wrap').height(descHeight);
             }
         });
     }

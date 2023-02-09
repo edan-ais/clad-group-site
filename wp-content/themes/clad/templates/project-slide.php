@@ -27,9 +27,17 @@ $total = $args['total_count'];
                         </h4>
                     <?php } ?>
                 </div>
-                <div class="project-desc">
-                    <?php if($description) { echo '<p>' . $description . '</p>'; } ?>
+
+                <?php if($description) { ?>
+                <div class="project-desc-container">
+                    <div class="project-desc-wrap">
+                        <div class="project-desc">
+                            <?php echo '<p>' . $description . '</p>'; ?>
+                        </div>
+                    </div>
+                    <button class="et_pb_button desc-toggle">Read Summary</button>
                 </div>
+                <?php } ?>
             </div>
         </div>
     </div>
