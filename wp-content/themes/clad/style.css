@@ -892,6 +892,7 @@ body.home  {
 
 /* ------------------ PROJECTS SECTION ------------------ */
 
+
 .project-slide {
     position: relative;
     background-size: cover;
@@ -1020,12 +1021,6 @@ body.home  {
 .home-section-team {
     background: rgb(37,69,89);
     background: linear-gradient(0deg, rgba(21,29,41,1) 0%, rgba(37,69,89,1) 100%);
-}
-
-.home-section-team .et_pb_row,
-.home-section-team .et_pb_column,
-.home-section-team .et_pb_module {
-    position: unset !important;
 }
 
 .team-slider {
