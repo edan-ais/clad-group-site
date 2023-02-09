@@ -960,6 +960,10 @@ body.home  {
 
 
 @media all and (max-width: 767px) {
+    .project-slide .project-details {
+        padding: 30px 5% 80px;
+    }
+
     .project-slide .project-details .project-content {
         width: 100%;
     }
