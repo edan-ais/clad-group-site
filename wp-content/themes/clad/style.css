@@ -1292,6 +1292,13 @@ body.home  {
     .team-slider .team-slide .person-title {
         color: var(--color-medblue) !important;
     }
+
+    .team-dots .slick-dots li span:before {
+        color: var(--color-lightblue);
+    }
+    .team-dots .slick-dots li span.slick-active:before {
+        color: var(--color-brightblue);
+    }
 }
 
 @media all and (max-width:767px) {

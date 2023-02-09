@@ -22,8 +22,8 @@ $total = $args['total_count'];
                 <div class="project-title">
                     <h3 class="h4"><?php the_title(); ?></h3>
                     <?php if($location) { ?>
-                        <h4 class="h6 project-location"><?php echo $location; ?><br />
-                        <?php if($location_2) { echo $location_2; } ?>
+                        <h4 class="h6 project-location"><?php echo $location; ?>
+                        <?php if($location_2) { echo '<br />' . $location_2; } ?>
                         </h4>
                     <?php } ?>
                 </div>
