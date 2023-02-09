@@ -167,7 +167,7 @@ function register_cpt_team() {
 /* --------------------------------------------------------------- */
 
 function display_project_slides( $atts ) {
-    $slider_content = '';
+    $project_content = '';
     $project_query = new WP_Query(array( 'post_type' => 'project', 'orderby' => 'date', 'order' => 'DESC', 'posts_per_page' => -1 ));
 
     $counter = 1;
@@ -178,18 +178,19 @@ function display_project_slides( $atts ) {
 
             ob_start();
             get_template_part('/templates/project', 'slide', array('index' => $counter, 'total_count' => $project_query->post_count));
-            $slider_content .= ob_get_clean();
+            $project_content .= ob_get_clean();
 
             $counter++;
         }
 
         ob_start();
         get_template_part('/templates/project', 'pagination');
-        $slider_content .= ob_get_clean();
+        $project_content .= ob_get_clean();
     }
 
     wp_reset_postdata();
-    return $slider_content;
+    
+    return $project_content;
 }
 
 add_shortcode( 'project_slides', 'display_project_slides');
