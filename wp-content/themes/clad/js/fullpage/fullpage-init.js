@@ -14,6 +14,8 @@
 			scrollHorizontally: true,
 			scrollHorizontallyKey: php_vars.fullpageScrollHorizontally_activationKey,
 			autoScrolling:true,
+			fixedElements: '.fp-header',
+			menu: '.fullpage-menu',
 			continuousVertical: false,
 			sectionSelector: '.home-section',
 			scrollOverflow: true,

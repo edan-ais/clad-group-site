@@ -167,7 +167,7 @@ function register_cpt_team() {
 /* --------------------------------------------------------------- */
 
 function display_project_slides( $atts ) {
-    $project_content = '';
+    $project_content = '<div class="project-slider-section home-section home-section-projects" data-anchor="our-work">';
     $project_query = new WP_Query(array( 'post_type' => 'project', 'orderby' => 'date', 'order' => 'DESC', 'posts_per_page' => -1 ));
 
     $counter = 1;
@@ -188,6 +188,8 @@ function display_project_slides( $atts ) {
         $project_content .= ob_get_clean();
     }
 
+    $project_content .= '</div>';
+
     wp_reset_postdata();
     
     return $project_content;
@@ -200,7 +202,7 @@ add_shortcode( 'project_slides', 'display_project_slides');
 /* --------------------------------------------------------------- */
 
 function display_team_slider() {
-    $slider_content = '<div class="team-slider-section home-section home-section-team">';
+    $slider_content = '<div class="team-slider-section home-section home-section-team" data-anchor="our-team">';
     $slider_content .= '<div class="team-section-title"><h2>Our Team</h2></div>';
 
     $team_query = new WP_Query(array( 'post_type' => 'person', 'orderby' => 'menu_order', 'order' => 'ASC', 'posts_per_page' => -1 ));

@@ -24,14 +24,19 @@ get_header();
         $anchor = get_field('anchor_slug', $post->ID) ? get_field('anchor_slug', $post->ID) : $post->post_name;
      
         $needs_wrapper = strpos( $shortcode_content, 'home-section' ) === false;
+        $is_divi = strpos( $shortcode_content, 'et_pb_section' ) === true;
 
         if ($needs_wrapper) {
             echo '<div class="home-section" data-anchor="' . $anchor . '">';
-            echo  $shortcode_content;
+            if($is_divi) {
+                echo  apply_filters('the_content', $content);
+            } else {
+                echo $shortcode_content;
+            }
             echo '</div>';
         } else {
             $new_string = 'data-anchor="' . $anchor . '" class="et_pb_section';
-            echo str_replace('class="et_pb_section', $new_string,  $shortcode_content);
+            echo str_replace('class="et_pb_section', $new_string,  apply_filters('the_content', $content));
         }
 
     endwhile;
