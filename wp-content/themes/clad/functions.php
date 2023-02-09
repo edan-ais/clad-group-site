@@ -69,6 +69,22 @@ function load_divi_custom_font($fonts) {
 }
 add_filter('et_websafe_fonts', 'load_divi_custom_font', 10, 2);
 
+
+/* --------------------------------------------------------------- */
+/* --------------- MAKE DIVI PROJECTS NOT PUBLIC ----------------- */
+/* --------------------------------------------------------------- */
+
+
+add_filter( 'et_project_posttype_args', 'mytheme_et_project_posttype_args', 10, 1 );
+
+function mytheme_et_project_posttype_args( $args ) {
+	return array_merge( $args, array(
+		'public'              => false,
+		'exclude_from_search' => true,
+		'publicly_queryable'  => false
+	));
+}
+
 /* --------------------------------------------------------------- */
 /* ----------- [CUSTOM POST TYPE] HOME PAGE SECTIONS ------------- */
 /* --------------------------------------------------------------- */
