@@ -214,9 +214,12 @@ add_shortcode( 'project_slides', 'display_project_slides');
 /* --------------- [SHORTCODE] DISPLAY TEAM SLIDER --------------- */
 /* --------------------------------------------------------------- */
 
-function display_team_slider() {
+function display_team_slider($atts) {
+
+    $title = $atts['title'] ? $atts['title'] : 'Our Team';
+
     $slider_content = '<div class="team-slider-section home-section home-section-team" data-anchor="our-team">';
-    $slider_content .= '<div class="team-section-title"><h2>Our Team</h2></div>';
+    $slider_content .= '<div class="team-section-title"><h2>' . $title . '</h2></div>';
 
     $team_query = new WP_Query(array( 'post_type' => 'person', 'orderby' => 'menu_order', 'order' => 'ASC', 'posts_per_page' => -1 ));
 
