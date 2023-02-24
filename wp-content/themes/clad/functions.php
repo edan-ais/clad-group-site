@@ -225,7 +225,7 @@ add_shortcode( 'project_slides', 'display_project_slides');
 function display_team_slider($atts) {
     $title = 'Our Team';
     
-    if($atts && $atts['title']) {
+    if($atts &&  $atts['title']) {
         $title = $atts['title'];
     }
 
