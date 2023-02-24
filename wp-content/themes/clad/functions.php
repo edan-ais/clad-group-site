@@ -223,8 +223,11 @@ add_shortcode( 'project_slides', 'display_project_slides');
 /* --------------------------------------------------------------- */
 
 function display_team_slider($atts) {
-
-    $title = $atts['title'] ? $atts['title'] : 'Our Team';
+    $title = 'Our Team';
+    
+    if($atts && $atts['title']) {
+        $title = $atts['title'];
+    }
 
     $slider_content = '<div class="team-slider-section home-section home-section-team" data-anchor="our-team">';
     $slider_content .= '<div class="team-section-title"><h2>' . $title . '</h2></div>';
