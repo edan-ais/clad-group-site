@@ -21,9 +21,9 @@
     --lineheight-sm: 1;
 
     --letterspacing-lg: .05em;
-
+    
     --font-headline: factoria, serif;
-    --font-body: proxima-nova, sans-serif;
+    --font-body: sofia-pro, sans-serif;
 }     
 
 @media all and (max-width: 1800px) {

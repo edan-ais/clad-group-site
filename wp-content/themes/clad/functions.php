@@ -59,12 +59,20 @@ function get_SH_activation_key() {
 /* --------------------------------------------------------------- */
 
 function load_divi_custom_font($fonts) {
-    $custom_font = array('proxima-nova' => array(
-        'styles'        => '300,400,500,700,300italic,400italic,500italic,700italic',
-        'character_set' => 'latin',
-        'type'          => 'sans-serif',
-        'standard'      => 1
-    ));
+    $custom_font = array(
+        'sofia-pro' => array(
+            'styles'        => '300,400,500,700,300italic,400italic,500italic,700italic',
+            'character_set' => 'latin',
+            'type'          => 'sans-serif',
+            'standard'      => 1
+        ),
+        'factoria' => array(
+            'styles'        => '800',
+            'character_set' => 'latin',
+            'type'          => 'serif',
+            'standard'      => 1
+        ),
+    );
     return array_merge($custom_font,$fonts);
 }
 add_filter('et_websafe_fonts', 'load_divi_custom_font', 10, 2);
