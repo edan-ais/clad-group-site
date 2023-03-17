@@ -5,6 +5,11 @@
             $('.team-dots .slick-active').removeClass('slick-active');
             $('.team-dots .slide-index-' + nextSlide).addClass('slick-active');
         });
+
+        $('.team-slider').on('init', function(){
+            console.log('loaded');
+            // left
+          });
           
         $('.team-slider').slick({
             infinite: true,
@@ -18,8 +23,7 @@
             customPaging: function( slick, index ) {
                 return `<span class="slide-index-${index} ${slick.currentSlide === index ? 'slick-active' : ''}">${index}</span>`;
             },
-            slide: '.team-slide',
-            adaptiveHeight: true
+            slide: '.team-slide'
           });
     });
 

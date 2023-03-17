@@ -13,22 +13,24 @@ function my_theme_enqueue_styles() {
     $data_to_pass['fullpage_licenseKey'] = 'LD7KH-6JG27-IN8K9-JXZ1H-VQWKM';
     $data_to_pass['fullpageScrollHorizontally_activationKey'] = get_SH_activation_key();
 
-    if(is_front_page()) {
-        // fullpage.js scripts
-        wp_enqueue_script( 'easings', get_stylesheet_directory_uri() . '/js/fullpage/vendors/easings.min.js', array(  'jquery' ), false, false );
-        wp_enqueue_script( 'scrolloverflow', get_stylesheet_directory_uri() . '/js/fullpage/vendors/scrolloverflow.min.js', array(  'jquery' ), false, false );
-        wp_enqueue_script( 'scrollhorizontally', get_stylesheet_directory_uri() . '/js/fullpage/vendors/fullpage.scrollHorizontally.min.js', array(  'jquery' ), false, false );
-        wp_enqueue_script( 'fullpage', get_stylesheet_directory_uri() . '/js/fullpage/fullpage.extensions.min.js', array(  'jquery', 'easings', 'scrolloverflow', 'scrollhorizontally' ), false, true );
-        wp_enqueue_script( 'fullpage-init', get_stylesheet_directory_uri() . '/js/fullpage/fullpage-init.js', array(  'jquery', 'fullpage' ), false, true );
-        wp_localize_script( 'fullpage-init', 'php_vars', $data_to_pass );
-        wp_enqueue_style( 'fullpage-style', get_stylesheet_directory_uri().'/js/fullpage/fullpage.min.css' );
-    }
 
     if(is_front_page() || is_singular('home_section') || ($post && has_shortcode($post->post_content, 'team_slider'))){
         wp_enqueue_script( 'slick', get_stylesheet_directory_uri() . '/js/slick/slick.min.js', array(  'jquery' ), false, false );
         wp_enqueue_style( 'slick-style', get_stylesheet_directory_uri().'/js/slick/slick.css' );
         wp_enqueue_style( 'slick-theme', get_stylesheet_directory_uri().'/js/slick/slick-theme.css' );
+    }
 
+    if(is_front_page()) {
+        // fullpage.js scripts
+        wp_enqueue_script( 'easings', get_stylesheet_directory_uri() . '/js/fullpage/vendors/easings.min.js', array(  'jquery' ), false, false );
+        wp_enqueue_script( 'scrollhorizontally', get_stylesheet_directory_uri() . '/js/fullpage/vendors/fullpage.scrollHorizontally.min.js', array(  'jquery' ), false, false );
+        wp_enqueue_script( 'fullpage', get_stylesheet_directory_uri() . '/js/fullpage/fullpage.extensions.min.js', array(  'jquery', 'easings', 'scrollhorizontally' ), false, true );
+        wp_enqueue_script( 'fullpage-init', get_stylesheet_directory_uri() . '/js/fullpage/fullpage-init.js', array(  'jquery', 'fullpage', 'slick' ), false, true );
+        wp_localize_script( 'fullpage-init', 'php_vars', $data_to_pass );
+        wp_enqueue_style( 'fullpage-style', get_stylesheet_directory_uri().'/js/fullpage/fullpage.min.css' );
+    }
+
+    if(is_singular('home_section') || ($post && has_shortcode($post->post_content, 'team_slider'))){
         wp_enqueue_script( 'team-slider', get_stylesheet_directory_uri() . '/js/team-slider.js', array(  'slick' ), false, false );
     }
 

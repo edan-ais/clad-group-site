@@ -1073,6 +1073,24 @@ body.home  {
     padding-bottom: 55px;
 }
 
+.team-slider .slick-list {
+    overflow: unset !important;
+}
+
+.team-slider .slick-track:before, .team-slider .slick-track:after {
+    display: none;
+}
+
+
+.team-slider .slick-track {
+    display: flex;
+    align-items: center;
+}
+
+.team-slider .team-slide {
+    float: none !important;
+}
+
 .et-fb-root-ancestor .team-slide {
     display: none !important;
 }
