@@ -28,6 +28,7 @@
             slidesToScroll: 1,
             arrows: true,
             dots: true,
+            draggable: false,
             prevArrow: '.team-prev',
             nextArrow: '.team-next',
             appendDots: '.team-dots',
@@ -76,7 +77,6 @@
 	}
 
 	function setOverflowDivHeight() {
-	
 		$('.home-section-team .fp-overflow').each(function() {
 			const overflow = $(this);
 			const height = getChildrenHeight(overflow);
