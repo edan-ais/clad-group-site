@@ -8,7 +8,7 @@
 	}); 
 
 	$(window).resize(function(){
-		setOverflowDivHeight();
+		fixTeamSlide();
 	});
 
 
@@ -29,6 +29,9 @@
             arrows: true,
             dots: true,
             draggable: false,
+			// swipeToSlide: false,
+			// touchMove: false,
+			zIndex: 2,
             prevArrow: '.team-prev',
             nextArrow: '.team-next',
             appendDots: '.team-dots',
@@ -59,7 +62,7 @@
 			}, 
 			afterRender: function(){
 				$('#home-page-slider').fadeTo(500, 1);
-				setOverflowDivHeight();
+				fixTeamSlide();
 			}
 		});
 	}
@@ -76,12 +79,20 @@
 		$('.home-section').last().append('<footer>' + footer + '</footer>');
 	}
 
-	function setOverflowDivHeight() {
-		$('.home-section-team .fp-overflow').each(function() {
-			const overflow = $(this);
-			const height = getChildrenHeight(overflow);
+	function fixTeamSlide() {
+		const windowWidth = $(window).width();
 
-			overflow.height(Math.ceil(height));
+		$('.home-section-team').each(function() {
+			const slide = $(this);
+			const overflow = $(this).find('.fp-overflow');
+
+			if(windowWidth > 981) {
+				const height = getChildrenHeight(overflow);
+	
+				overflow.height(Math.ceil(height));
+			} else {
+				overflow.height('auto');
+			}
 		});
 	}
 

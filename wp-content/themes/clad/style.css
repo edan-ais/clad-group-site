@@ -1142,7 +1142,11 @@ body.home  {
     bottom: 0;
     left: 0;
     width: 100%;
-    z-index: 8;
+    z-index: 9;
+}
+
+.team-pagination * {
+    z-index: 9;
 }
 
 .team-section-title {
@@ -1272,6 +1276,13 @@ body.home  {
     
 
 @media all and (max-width:980px) {
+    .home-section-team {
+        z-index: 9;
+    }
+    .home-section-team + .home-section {
+        z-index: 8;
+    }
+
     .team-slider {
         background: #fff;
         padding: 0 !important;
@@ -1287,6 +1298,7 @@ body.home  {
         height: 100vh; 
         height: calc(var(--vh, 1vh) * 100);
         position: relative;
+        z-index: 1;
     }
 
     .team-photo {
@@ -1295,6 +1307,7 @@ body.home  {
         top: 0;
         left: 0;
         width: 100%;
+        z-index: 1;
     }
     
     .team-photo img {
@@ -1310,13 +1323,14 @@ body.home  {
         width: 100%;
         color: inherit;
         border-top: none;
-        padding: 30px 5vw 85px;
+        padding: 30px 5vw;
         position: absolute;
-        bottom: 0;
+        bottom: 55px;
         height: auto;
         overflow-y: visible;
         min-height: none;
         background: #fff;
+        z-index: 2;
     }
 
     .team-section-title {
@@ -1325,14 +1339,24 @@ body.home  {
 
     .team-pagination {
         padding: 30px 0;
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
+        /* position: fixed; */
         height: 85px;
-        z-index:9;
         background: #fff;
+        /* bottom: auto; */
+        /* top: calc(100% - 85px); */
+        z-index:999!important;
+        position: absoulte !important;
+        opacity: 1 !important;
+        -webkit-transform: translate3d(0,0,0);
+        /* opacity: 0;
+        transition: opacity 500ms linear 0s;
+        transform: translateY(100%); */
     }
+
+    /* .fp-viewing-our-team .team-pagination {
+        opacity: 1;
+        transform: translateY(0);
+    } */
 
     .team-pagination-nav {
         width: 100%;
