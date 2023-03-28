@@ -1073,9 +1073,10 @@ body.home  {
     padding-bottom: 55px;
 }
 
-/* .team-slider .slick-list {
-    overflow: unset !important;
-} */
+.team-slider .slick-list {
+    /* overflow: unset !important; */
+    z-index: 1;
+}
 
 /* .team-slider .slick-track:before, .team-slider .slick-track:after {
     display: none;

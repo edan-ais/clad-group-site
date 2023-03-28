@@ -6,10 +6,10 @@
             $('.team-dots .slide-index-' + nextSlide).addClass('slick-active');
         });
 
-        $('.team-slider').on('init', function(){
-            console.log('loaded');
-            // left
-          });
+        // $('.team-slider').on('init', function(){
+        //     console.log('loaded');
+        //     // left
+        //   });
           
         $('.team-slider').slick({
             infinite: true,
